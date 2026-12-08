@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-label="AdShield Pro Chrome MV3 Architecture">
+  <rect width="1200" height="280" rx="14" fill="#05070b"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.25" fill="none" stroke="#1e3a8a" stroke-width="1.5"/>
+
+  <text x="36" y="40" fill="#10b981" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="700">ADSHIELD PRO · CHROME MANIFEST V3 AD &amp; TRACKER BLOCKER</text>
+  <text x="1164" y="40" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="12">216 DNR Rules · Cosmetic CSS · Service Worker</text>
+  <line x1="36" y1="56" x2="1164" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+  <rect x="36" y="76" width="340" height="172" rx="10" fill="#0b101d" stroke="#10b981" stroke-opacity="0.7" stroke-width="1.2"/>
+  <text x="54" y="104" fill="#e6edf7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">1. Network Layer (DNR Engine)</text>
+  <g font-family="ui-monospace, monospace" font-size="11.5" fill="#93c5fd">
+    <rect x="54" y="120" width="304" height="34" rx="6" fill="#05070b" stroke="#1e293b"/><text x="66" y="141">rules/rules.json (216 Static Rules)</text>
+    <rect x="54" y="162" width="304" height="34" rx="6" fill="#05070b" stroke="#1e293b"/><text x="66" y="183">DeclarativeNetRequest Feedback</text>
+    <rect x="54" y="204" width="304" height="28" rx="6" fill="#05070b" stroke="#1e293b"/><text x="66" y="222" fill="#10b981">Zero-Overhead Request Blocking</text>
+  </g>
+
+  <path d="M382,162 L416,162" stroke="#3b82f6" stroke-width="1.6"/>
+  <polygon points="414,157 424,162 414,167" fill="#3b82f6"/>
+
+  <rect x="426" y="76" width="348" height="172" rx="10" fill="#0b101d" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="444" y="104" fill="#60a5fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">2. Cosmetic &amp; DOM Layer</text>
+  <g font-family="ui-monospace, monospace" font-size="11.5" fill="#e6edf7">
+    <rect x="444" y="120" width="312" height="34" rx="6" fill="#05070b" stroke="#1e293b"/><text x="456" y="141">content/cosmetic.css (document_start)</text>
+    <rect x="444" y="162" width="312" height="34" rx="6" fill="#05070b" stroke="#1e293b"/><text x="456" y="183">content/content.js (DOM &amp; Ad-Skip)</text>
+    <rect x="444" y="204" width="312" height="28" rx="6" fill="#05070b" stroke="#1e293b"/><text x="456" y="222" fill="#64748b">all_frames: true · Anti-Adblock Shield</text>
+  </g>
+
+  <path d="M780,162 L814,162" stroke="#3b82f6" stroke-width="1.6"/>
+  <polygon points="812,157 822,162 812,167" fill="#3b82f6"/>
+
+  <rect x="824" y="76" width="340" height="172" rx="10" fill="#0b101d" stroke="#1e3a8a" stroke-width="1.2"/>
+  <text x="842" y="104" fill="#e6edf7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">3. Control &amp; Privacy</text>
+  <g font-family="ui-monospace, monospace" font-size="11.5" fill="#93c5fd">
+    <rect x="842" y="120" width="304" height="34" rx="6" fill="#05070b" stroke="#1e293b"/><text x="854" y="141">Popup UI + Per-Site Whitelist</text>
+    <rect x="842" y="162" width="304" height="34" rx="6" fill="#05070b" stroke="#1e293b"/><text x="854" y="183">MV3 Service Worker Counters</text>
+    <rect x="842" y="204" width="304" height="28" rx="6" fill="#05070b" stroke="#1e293b"/><text x="854" y="222" fill="#60a5fa">100% Local · Zero Telemetry</text>
+  </g>
+</svg>
